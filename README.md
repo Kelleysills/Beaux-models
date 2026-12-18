@@ -1,2 +1,2 @@
-# lyra-models
-Lyra 2 - Sills BluePrint's own song analyst (model files the app downloads)
+# Beaux-models
+BeauxAI- Sills BluePrint's own song analyst (model files the app downloads)
